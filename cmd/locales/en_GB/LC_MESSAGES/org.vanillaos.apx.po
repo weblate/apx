@@ -1,7 +1,8 @@
+# Andi Chandler <andibing@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-08-24 05:39+0000\n"
-"Last-Translator: Prefill add-on <noreply-addon-prefill@weblate.org>\n"
+"PO-Revision-Date: 2026-11-14 17:51+0000\n"
+"Last-Translator: Andi Chandler <andibing@users.noreply.hosted.weblate.org>\n"
 "Language-Team: English (United Kingdom) <https://hosted.weblate.org/projects/"
 "vanilla-os/apx/en_GB/>\n"
 "Language: en_GB\n"
@@ -9,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 msgid "apx.cmd.pkgmanagers"
 msgstr "Work with the package managers that are available in apx."
@@ -327,20 +328,14 @@ msgstr "Usage"
 msgid "apx.msg.version"
 msgstr "Show version for apx."
 
-#, fuzzy
-#| msgid "apx.cmd.subsystem.remove"
 msgid "apx.subsystem.dev"
-msgstr "Remove the specified packages."
+msgstr "apx.subsystem.dev"
 
-#, fuzzy
-#| msgid "apx.cmd.subsystem.start"
 msgid "apx.subsystem.singularityos"
-msgstr "Start the subsystem."
+msgstr "apx.subsystem.singularityos"
 
-#, fuzzy
-#| msgid "apx.cmd.subsystem.run"
 msgid "apx.subsystem.work"
-msgstr "Run command inside subsystem."
+msgstr "apx.subsystem.work"
 
 msgid "apx.terminal.false"
 msgstr "no"
@@ -742,30 +737,23 @@ msgstr "Are you sure you want to remove '%s'?"
 msgid "subsystems.rm.info.success"
 msgstr "Removed subsystem '%s'."
 
-#, fuzzy
 msgid "apx.arg.command"
 msgstr "apx.arg.command"
 
-#, fuzzy
 msgid "apx.arg.packages"
 msgstr "apx.arg.packages"
 
-#, fuzzy
 msgid "apx.arg.query"
 msgstr "apx.arg.query"
 
-#, fuzzy
 msgid "apx.arg.package"
 msgstr "apx.arg.package"
 
-#, fuzzy
 msgid "apx.arg.applications"
 msgstr "apx.arg.applications"
 
-#, fuzzy
 msgid "apx.arg.stack"
 msgstr "apx.arg.stack"
 
-#, fuzzy
 msgid "apx.arg.pkgmanager"
 msgstr "apx.arg.pkgmanager"
